@@ -3,7 +3,8 @@
 #
 
 # Name of your site (displayed in the header)
-name: Rain Huang's personal site
+name: Yu (Rain) Huang
+
 
 # Short bio or description (displayed in the header)
 description: a statistician and mathematician with a keen interest in human behaviors
@@ -41,7 +42,7 @@ google_analytics:
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url:
+url: https://rainhy93.github.io
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
